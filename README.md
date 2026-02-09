@@ -1,6 +1,6 @@
 # Signal Relay - Decentralized Trading Signal Infrastructure
 
-## 🏆 Linera Buildathon Wave 6 Submission
+## 🏆 Linera Buildathon Wave 7 Submission
 
 A real-time trading signal relay system built on Linera's microchain architecture, enabling high-frequency signal distribution without network congestion.
 
