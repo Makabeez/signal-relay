@@ -136,4 +136,4 @@ MIT
 
 ---
 
-*Built for Linera Buildathon Wave 6 - February 2026*
+*Built for Linera Buildathon Wave 7 - February 2026*
